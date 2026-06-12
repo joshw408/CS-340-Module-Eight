@@ -1,1 +1,19 @@
 # CS-340-Module-Eight
+
+**How do you write programs that are maintainable, readable, and adaptable? Especially consider your work on the CRUD Python module from Project One, which you used to connect the dashboard widgets to the database in Project Two. What were the advantages of working in this way? How else could you use this CRUD Python module in the future?**
+
+I write programs that are maintainable, readable, and adaptable by separating functionality into reusable components, using descriptive variable and function names, and organizing code so that each part has a single responsibility. For example in this project, the CRUD Python module developed in Project One encapsulated all database operations, allowing the dashboard in Project Two to interact with MongoDB through a clean and consistent interface. This approach reduced code duplication, simplified debugging, and made it easier to modify database logic without affecting the dashboard itself.
+
+One of the greatest advantages of this design is reusability. The same CRUD module could be imported into multiple Python applications without rewriting the database connection or query logic. In the future, this module could be extended for additional web applications, reporting tools, command-line utilities, or REST APIs that require access to the Austin Animal Center database or similar MongoDB collections.
+
+**How do you approach a problem as a computer scientist? Consider how you approached the database or dashboard requirements that Grazioso Salvare requested. How did your approach to this project differ from previous assignments in other courses? What techniques or strategies would you use in the future to create databases to meet other client requests?**
+
+When approaching a problem, I begin by analyzing the client's requirements and breaking the problem into smaller, manageable components. For this project, I first verified that the MongoDB database could be accessed securely through the reusable CRUD module before implementing the interactive dashboard features. Once the data layer was functioning correctly, I focused on building and testing each dashboard component independently, including the filters, data table, map, and pie chart, before integrating them into the final application.
+
+Compared to previous programming assignments, this project emphasized the interaction between multiple technologies rather than focusing solely on algorithms or standalone programs. It required consideration of database design, user interface development, and software architecture working together as a complete system. In future projects, I would continue using modular design principles, reusable data access layers, and iterative testing to develop database-driven applications that can adapt to evolving client requirements.
+
+**What do computer scientists do, and why does it matter? How would your work on this type of project help a company, like Grazioso Salvare, to do their work better?**
+
+Computer scientists design and develop software solutions that help organizations collect, manage, analyze, and present information efficiently. Their work matters because well-designed systems improve decision-making, automate repetitive tasks, and allow users to focus on solving real-world problems instead of manually processing data.
+
+For Grazioso Salvare, this dashboard provides a centralized and interactive way to analyze animal shelter records and quickly identify dogs that meet the criteria for specialized rescue training. Rather than manually reviewing thousands of records, staff can apply filters and immediately visualize relevant data through tables, maps, and charts. This improves efficiency, reduces the likelihood of human error, and enables the organization to make faster, data-driven decisions when selecting rescue candidates.
