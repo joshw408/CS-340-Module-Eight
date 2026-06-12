@@ -1,0 +1,16 @@
+Hello Everyone,
+
+My name is Josh, I reside in the San Francisco Bay Area and looking forward to brush up on my server data base skills!
+
+Create a JSON data element that identifies you by name with this course information. For example: { "firstName": "Pat", "lastName": "Smith", "currentJob":"engineer", "currentLocation":"NH" }
+	{ "firstName": "Joshua", "lastName": "Williamson", "currentJob":"Serviceability Engineer", "currentLocation":"CA", "course":"CS-340 Client/Server Development" }
+
+What is your prior experience with databases? What experience, if any, do you have with SQL? NoSQL?
+	In my day to day I utilize SQL for data antalytics. For example, how many servers are running on a specific chip set, or any many servers in the field are on a specific OS code. With this data I can utilize it to better understand trends in the field or help understand how many customers may be affected by a specific issue.
+
+What is your favorite Python IDE (for example, Jupyter Notebook or PyCharm) and why?
+	I would say PyCharm it was one of the first Python IDEs I worked with. I do not use Python on a daily basis but I found it the debugging tools and project management to be straight forward.
+
+What are some examples of databases that you use in your daily home or work life? What kinds of successes or failures have you had using databases? For example, consider databases that you might have used when shopping for shoes online. How well has searching for a specific item, like "blue suede shoes", worked? How easily can you navigate the website to find items in a specific category? What difficulties have you encountered?
+	I utilize Snowflake to help generate SQL queries. Tableau is another example to help utilize SQL databases to build out graphs and trend data. I'm not the greatest at generating SQL queries so with AI automation tools it can help generate complex SQL queries to run reports. Success wise it can help cut down on time. Instead of spending hours plugging away to get the query to work I can have a query completed faster. One failure can be the lack of knowledge at times. For example I can run a query and the data may look correct, however if I do not know what I am looking at the data can be misinterpreted incorrectly. Not understanding how the data is stored can be another issue. Having the data pull incorrect fields can generate results that I end up having to correct and can sometimes waste more time than if I had known where to look to begin with. Luckily Snowflake allows queries to be saved so if I ever need to go back and reuse old quieries I can utilize this to cut down on time.
+	For the blue suede shoes scenario, searching for “blue suede shoes” depends on how well the product data is stored and queried. If the database has clear fields like color, material, and category, the search can return accurate results using filters such as color = 'blue' and material = 'suede'. If the data is not organized correctly and only sotred as general descriptions the search may also return unreleated items which would not be very helpful.
